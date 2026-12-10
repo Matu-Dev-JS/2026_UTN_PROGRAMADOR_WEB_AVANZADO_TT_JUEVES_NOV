@@ -1,0 +1,4 @@
+En codeigniter los archivos .php NO van sueltos
+Las URLs llaman a los controladores
+
+EJEMPLO: http://localhost/index.php/alumnos ejecuta el index() del controlador de Alumnos
